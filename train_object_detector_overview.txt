@@ -1,0 +1,35 @@
+train:
+    - 1 epoch
+    - Roboflow Images: https://universe.roboflow.com/roboflow-universe-projects/license-plate-recognition-rxg4e/dataset/4
+
+train2:
+    - 20 epochs
+    - Roboflow Images: https://universe.roboflow.com/roboflow-universe-projects/license-plate-recognition-rxg4e/dataset/4
+
+train5:
+    - 100 epochs
+    - Roboflow Images: https://universe.roboflow.com/max-mustermann-gmm7j/german-license-plates-hptbz/dataset/7
+    - based on train2 but finetuning with German LP
+
+train3:
+    - based on train2 (20epochs) + additional own 80 epochs
+    - Roboflow Images: https://universe.roboflow.com/roboflow-universe-projects/license-plate-recognition-rxg4e/dataset/4
+
+train4:
+    - based on train3 (80 epochs)
+    - finetuning with German LP
+
+
+OBB:
+train7:
+    - 5 epochs
+    - "yolo11n-obb.yaml"
+
+train:
+    - 26 epochs
+    - "yolo11n-obb.yaml"
+
+
+train2:
+    - 100 epochs
+    - "yolo26n-obb.pt"

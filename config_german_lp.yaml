@@ -1,0 +1,7 @@
+path: C:\Users\Hanyu\Documents\Master_Aalen\Masterarbeit\MA_ALPR_Code\ALPR_First_Tryouts\dataset_german_lps # dataset root dir
+train: train\images # train images (relative to 'path')
+val: valid\images  # valid images (relative to 'path')
+
+# Classes
+names:
+  0: LP
