@@ -4,29 +4,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c47e5dd2-c17c-45a7-93a9-81f6f1718a23" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/ALPR_First_Tryouts.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Yolo_tryout.ipynb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config_german_lp.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/dataset_YOLO_oriented_bb/data1.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/download_dataset.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/best_lp_detector.pt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/new_folder_structure.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/train_object_detector.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/train_object_detector_OBB.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/train_object_detector_overview.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/util.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sort/requirements.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sort/sort.py" beforeDir="false" afterPath="$PROJECT_DIR$/sort/sort.py" afterDir="false" />
+    <list default="true" id="c47e5dd2-c17c-45a7-93a9-81f6f1718a23" name="Changes" comment="commit all files">
+      <change beforePath="$PROJECT_DIR$/.idea/ALPR_First_Tryouts.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/ALPR_First_Tryouts.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config_german_lp.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dataset_YOLO_oriented_bb/data1.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/dataset_YOLO_oriented_bb/data1.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/new_folder_structure.py" beforeDir="false" afterPath="$PROJECT_DIR$/new_folder_structure.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/runs/obb/train2/results.csv" beforeDir="false" afterPath="$PROJECT_DIR$/runs/obb/train2/results.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/runs/obb/train2/weights/best.pt" beforeDir="false" afterPath="$PROJECT_DIR$/runs/obb/train2/weights/best.pt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/runs/obb/train2/weights/last.pt" beforeDir="false" afterPath="$PROJECT_DIR$/runs/obb/train2/weights/last.pt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test.py" beforeDir="false" afterPath="$PROJECT_DIR$/test.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/train_object_detector.py" beforeDir="false" afterPath="$PROJECT_DIR$/train_object_detector.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/train_object_detector_OBB.py" beforeDir="false" afterPath="$PROJECT_DIR$/train_object_detector_OBB.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/train_object_detector_overview.txt" beforeDir="false" afterPath="$PROJECT_DIR$/train_object_detector_overview.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -78,6 +70,8 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;C:/Users/Hanyu/Documents/Master_Aalen/Masterarbeit/MA_ALPR_Code/ALPR_First_Tryouts/dataset_YOLO_oriented_bb&quot;,
@@ -116,6 +110,7 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -129,8 +124,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-9c94529fcfe0-JavaScript-PY-252.26199.168" />
-        <option value="bundled-python-sdk-b3d66beaba9a-c6efb3732140-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26199.168" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.31033.139" />
+        <option value="bundled-python-sdk-2653e85de345-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.31033.139" />
       </set>
     </attachedChunks>
   </component>
@@ -159,21 +154,45 @@
       <workItem from="1764021709700" duration="5895000" />
       <workItem from="1767975405154" duration="442000" />
       <workItem from="1768556783441" duration="24666000" />
-      <workItem from="1768650144404" duration="10001000" />
+      <workItem from="1768650144404" duration="41557000" />
+      <workItem from="1772289650016" duration="921000" />
+      <workItem from="1773470785055" duration="6979000" />
+      <workItem from="1774598813094" duration="4674000" />
     </task>
+    <task id="LOCAL-00001" summary="commit all files">
+      <option name="closed" value="true" />
+      <created>1768674806825</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1768674806826</updated>
+    </task>
+    <task id="LOCAL-00002" summary="commit all files">
+      <option name="closed" value="true" />
+      <created>1768674893183</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1768674893183</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="commit all files" />
+    <option name="LAST_COMMIT_MESSAGE" value="commit all files" />
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/ALPR_First_Tryouts$sort.coverage" NAME="sort Coverage Results" MODIFIED="1759814918721" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/sort" />
+    <SUITE FILE_PATH="coverage/ALPR_First_Tryouts$main.coverage" NAME="main Coverage Results" MODIFIED="1774000247312" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/ALPR_First_Tryouts$download_dataset.coverage" NAME="download_dataset Coverage Results" MODIFIED="1761138828114" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/ALPR_First_Tryouts$main.coverage" NAME="main Coverage Results" MODIFIED="1768556892784" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/ALPR_First_Tryouts$test.coverage" NAME="test Coverage Results" MODIFIED="1768657300909" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/ALPR_First_Tryouts$util.coverage" NAME="util Coverage Results" MODIFIED="1760445034490" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/ALPR_First_Tryouts$train_object_detector.coverage" NAME="train_object_detector Coverage Results" MODIFIED="1768582290446" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ALPR_First_Tryouts$test.coverage" NAME="test Coverage Results" MODIFIED="1768769288100" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ALPR_First_Tryouts$sort.coverage" NAME="sort Coverage Results" MODIFIED="1759814918721" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/sort" />
     <SUITE FILE_PATH="coverage/ALPR_First_Tryouts$new_folder_structure.coverage" NAME="new_folder_structure Coverage Results" MODIFIED="1768650245556" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/ALPR_First_Tryouts$train_object_detector_OBB.coverage" NAME="train_object_detector_OBB Coverage Results" MODIFIED="1768659205077" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ALPR_First_Tryouts$train_object_detector_OBB.coverage" NAME="train_object_detector_OBB Coverage Results" MODIFIED="1774000265169" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

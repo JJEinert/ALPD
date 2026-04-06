@@ -28,8 +28,15 @@ train7:
 train:
     - 26 epochs
     - "yolo11n-obb.yaml"
+    - imgsz=640
 
 
 train2:
     - 100 epochs
     - "yolo26n-obb.pt"
+    - imgsz=640
+
+train3 - 20.03.2026:
+    - 10 epochs
+    - "yolo26n-obb.pt"
+    - imgsz=320
